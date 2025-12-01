@@ -1,0 +1,31 @@
+{
+  "name": "wp-abilities-api-marketplace",
+  "owner": {
+    "name": "Nathan Onn",
+    "email": "hello@nathanonn.com"
+  },
+  "plugins": [
+    {
+      "name": "wp-abilities-api",
+      "source": "./.claude/skills/wp-abilities-api",
+      "description": "Intelligent documentation system for the WordPress Abilities API. Activate automatically when working with WordPress plugins, ability registration, or when WordPress Abilities API terms are mentioned (wp_register_ability, ability categories, REST API, etc.). Provides context-aware documentation retrieval - fetches implementation guides for coding queries, API references for parameter lookups, and smart multi-page fetching for complex integrations.",
+      "version": "1.0.0",
+      "author": {
+        "name": "Nathan Onn"
+      },
+      "keywords": [
+        "wordpress",
+        "abilities-api",
+        "wp-abilities",
+        "documentation",
+        "php",
+        "rest-api",
+        "javascript",
+        "plugin-development"
+      ],
+      "homepage": "https://github.com/nathanonn/claude-skills-wp-abilities-api",
+      "repository": "https://github.com/nathanonn/claude-skills-wp-abilities-api.git",
+      "license": "MIT"
+    }
+  ]
+}
